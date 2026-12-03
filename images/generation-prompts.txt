@@ -1,0 +1,24 @@
+画像生成: built-in image_gen
+各画像は1点ずつ独立した生成リクエストで作成しました。
+
+hero.png
+Use case: stylized-concept. Asset type: wide creator-school website hero illustration, landscape 3:1. Primary request: premium Japanese anime key visual of an adult young woman with a short black bob, expressive blue gray eyes, blue jacket, white top, upper body positioned at the center around 55% across. Background dreamy futuristic Japanese city, luminous cobalt blue cyan violet and pink, glowing sky. Keep leftmost 30% darker blue with quiet open space for white HTML heading; rightmost 25% defocused darker blue city for news panel. Beautiful crisp cinematic anime illustration, refined linework. No text, no lettering, no logos, no watermark, no website UI. One standalone full-bleed illustration.
+
+graphic.png
+Use case: stylized-concept. Asset type: portrait 2:3 illustration for graphic and movie course. Adult young woman anime creator with short dark purple hair and large neon cyan headphones seated at a creative desk, drawing on pen display with vivid computer screens, side view turning toward viewer. Futuristic midnight blue studio, cyan screen glow, magenta rim light. Premium crisp Japanese anime key art, detailed but elegant, subject occupies upper 75%, bottom darker for later HTML caption. No text, no logos, no watermark, no UI. Single individual full-bleed image.
+
+game.png
+Use case: stylized-concept. Asset type: landscape 3:2 illustration for game creative course. Original adult young woman fantasy adventurer, short dark tousled hair, amber eyes, intricately crafted black and gold leather costume, fur shoulder detail, sunset luminous sky and floating embers, character close-up centered. Premium cinematic Japanese game anime key art, warm orange gold highlights, rich shadows, bottom darker for later HTML caption. No text, no logos, no watermark, no website UI. Single standalone illustration.
+
+ui.png
+Use case: stylized-concept. Asset type: landscape 4:3 illustration for UI UX design course. Adult young woman with short black bob, over-ear headphones, blue-gray hoodie viewed in profile at right, gazing over dreamy futuristic neon Japanese city at night, deep cobalt cyan with pink holographic city lights. High-end Japanese anime background and delicate crisp character linework, lower area dark blue for later HTML caption. No text, no logos, no watermark, no UI. One standalone illustration.
+
+illustration.png
+Use case: stylized-concept. Asset type: portrait 2:3 illustration course artwork. Original adult wandering samurai with long windswept black hair and layered armor, intense elegant silhouette in profile facing left, black sumi-e brush strokes and precise manga ink hatching on warm white paper, dynamic flowing garment, dramatic ink splashes, few expressive gray details. Refined contemporary Japanese ink and manga illustration, black and white, full-bleed standalone image. No text, no logos, no watermark.
+
+about.png
+Use case: stylized-concept. Asset type: landscape 4:3 illustration for small creator-school gallery tile. Original Japanese fantasy anime painting, adult young adventurer with auburn hair and white shirt reaching forward through a sunlit lush green forest, floating leaves and tiny fairy-like lights, warm cream and sage green and pale gold palette, painterly detailed storybook composition and expressive graceful pose. No text, no logos, no watermark, no website UI. One standalone image.
+
+product.png
+Use case: stylized-concept. Asset type: landscape 16:9 game feature promotional illustration. Original adult young woman with short dark bob and blue-gray hoodie seen from behind in three-quarter profile on a rooftop, looking across a breathtaking futuristic Japanese city, glowing cyan blue skyscrapers, neon magenta streets, luminous horizon. Premium cinematic anime key art, crisp layered urban detail, deep cobalt blue palette, blue and magenta light. Keep upper-left quieter and dark enough for later white HTML copy. No text, no logos, no watermark, no UI. One individual full-bleed landscape.
+

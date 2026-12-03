@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="好きを、未来をつくる力に。GRID DESIGNのクリエイタースクール練習サイト。"
+        />
+        <title>GRID DESIGN | CREATOR SCHOOL</title>
+        <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
+        <link rel="preload" href="assets/hero.webp" as="image" />
+        <link rel="stylesheet" href="style.css" />
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">コンテンツへ移動</a>
+        <header class="sidebar">
+            <a class="brand" href="#top" aria-label="GRID DESIGN ホーム"
+                ><img
+                    src="assets/logo-mark.svg"
+                    alt=""
+                    width="39"
+                    height="46"
+                /><span
+                    ><strong>GRID DESIGN</strong><small>GA COMPANY</small></span
+                ></a
+            >
+            <button
+                class="menu-toggle"
+                aria-label="メニューを開く"
+                aria-expanded="false"
+                aria-controls="navigation"
+            >
+                <span></span><span></span>
+            </button>
+            <div class="sidebar-content" id="navigation">
+                <nav class="main-nav" aria-label="メインナビゲーション">
+                    <a class="active" href="#about"
+                        ><span>About</span><span class="nav-arrow">›</span></a
+                    >
+                    <a href="#product"
+                        ><span>Product</span><span class="nav-arrow">›</span></a
+                    >
+                    <a href="#news"
+                        ><span>News</span><span class="nav-arrow">›</span></a
+                    >
+                    <a href="#contact"
+                        ><span>Contact</span><span class="nav-arrow">›</span></a
+                    >
+                </nav>
+                <div class="sidebar-actions">
+                    <button class="button gradient" data-open="admission">
+                        <svg><use href="#icon-spark" /></svg>今すぐ入校する<span
+                            >↗</span
+                        >
+                    </button>
+                    <button class="button outline" data-open="reservation">
+                        <svg><use href="#icon-calendar" /></svg
+                        >オンライン説明会予約
+                    </button>
+                </div>
+                <div class="sidebar-message">
+                    <p>“好き”を仕事に。</p>
+                    <span
+                        >クリエイティブで<br />あふれる未来を、<br />一緒に。</span
+                    >
+                </div>
+                <div class="sidebar-bottom">
+                    <div class="socials" aria-label="SNS">
+                        <button data-social="X" aria-label="X">
+                            <svg><use href="#icon-x" /></svg></button
+                        ><button data-social="Instagram" aria-label="Instagram">
+                            <svg><use href="#icon-instagram" /></svg></button
+                        ><button data-social="YouTube" aria-label="YouTube">
+                            <svg><use href="#icon-youtube" /></svg></button
+                        ><a href="#contact" aria-label="お問い合わせ"
+                            ><svg><use href="#icon-mail" /></svg
+                        ></a>
+                    </div>
+                    <small>© GRID DESIGN</small>
+                </div>
+            </div>
+            <div class="sidebar-ribbon" aria-hidden="true"></div>
+        </header>
+        <main id="main">
+            <section class="hero" id="top" aria-labelledby="hero-title">
+                <img
+                    class="hero-image"
+                    src="assets/hero.webp"
+                    alt="青く輝く未来都市を背景にした、青いジャケットのクリエイター"
+                    width="2172"
+                    height="724"
+                    fetchpriority="high"
+                />
+                <div class="hero-shade"></div>
+                <div class="hero-corner" aria-hidden="true"></div>
+                <div class="hero-copy">
+                    <p class="eyebrow">CAREER ART</p>
+                    <h1 id="hero-title">CREATOR<br />SCHOOL</h1>
+                    <p class="company">GA COMPANY</p>
+                    <p class="hero-tagline">
+                        好きなことで、<br />世界をつくる人を育てる。
+                    </p>
+                </div>
+                <aside
+                    class="news-panel"
+                    id="news"
+                    aria-labelledby="news-title"
+                >
+                    <h2 id="news-title">NEWS</h2>
+                    <div class="news-list">
+                        <button data-news="0">
+                            <time datetime="2025-09-25">2025.09.25</time
+                            ><span>オンライン説明会を開催します</span
+                            ><b>›</b></button
+                        ><button data-news="1">
+                            <time datetime="2025-09-18">2025.09.18</time
+                            ><span>新たに3つのコースを追加</span
+                            ><b>›</b></button
+                        ><button data-news="2">
+                            <time datetime="2025-09-10">2025.09.10</time
+                            ><span>卒業生の作品をピックアップ</span><b>›</b>
+                        </button>
+                    </div>
+                    <button class="pill-button" data-open="news">
+                        すべてのニュースを見る <span>›</span>
+                    </button>
+                </aside>
+                <div class="hero-dots" aria-hidden="true"></div>
+            </section>
+            <section
+                class="courses"
+                id="about"
+                aria-label="学びのコースとスクールについて"
+            >
+                <button class="course-card graphic" data-course="graphic">
+                    <img
+                        src="assets/graphic.webp"
+                        alt="ヘッドホンをつけ、液晶ペンタブレットで制作するクリエイター"
+                        width="1024"
+                        height="1536"
+                    /><span class="card-caption"
+                        ><strong>GRAPHIC &amp; MOVIE</strong
+                        ><span
+                            >映像・デザイン・イラストで<br />表現する力を学ぶ</span
+                        ><i class="circle-arrow">→</i></span
+                    ><span class="course-number">01 / CREATE</span>
+                </button>
+                <button class="course-card game" data-course="game">
+                    <img
+                        src="assets/game.webp"
+                        alt="夕焼けを背にした、金色の衣装のファンタジー冒険者"
+                        width="1536"
+                        height="1024"
+                    /><span class="card-caption"
+                        ><strong>GAME CREATIVE</strong
+                        ><span>ゲーム制作の基礎から<br />実践まで</span
+                        ><i class="circle-arrow">→</i></span
+                    ><span class="course-number">02 / PLAY</span>
+                </button>
+                <button class="course-card ui" data-course="ui">
+                    <img
+                        src="assets/ui.webp"
+                        alt="ヘッドホンの少女がネオンの都市を眺めるコンセプトアート"
+                        width="1448"
+                        height="1086"
+                    /><span class="card-caption"
+                        ><strong>UI/UX DESIGN</strong
+                        ><span>ユーザーに寄り添う<br />デザインを学ぶ</span
+                        ><i class="circle-arrow">→</i></span
+                    ><span class="course-number">03 / DESIGN</span>
+                </button>
+                <button
+                    class="course-card illustration"
+                    data-course="illustration"
+                >
+                    <img
+                        src="assets/illustration.webp"
+                        alt="躍動感ある筆致で描いた、墨絵のサムライ"
+                        width="1024"
+                        height="1536"
+                    /><span class="card-caption"
+                        ><strong>ILLUSTRATION</strong
+                        ><span>個性を表現する<br />イラスト力を磨く</span
+                        ><i class="circle-arrow">→</i></span
+                    ><span class="course-number dark">04 / DRAW</span>
+                </button>
+                <button
+                    class="gallery-tile"
+                    data-open="artwork"
+                    aria-label="森の冒険者の作品を拡大"
+                >
+                    <img
+                        src="assets/about.webp"
+                        alt="木漏れ日の森を冒険する、白いシャツのキャラクター"
+                        width="1448"
+                        height="1086"
+                    /><span>STUDENT WORKS <b>↗</b></span>
+                </button>
+                <button class="about-card" data-open="about">
+                    <span class="mini-label">LEARN. CREATE. CONNECT.</span
+                    ><strong>About Our School</strong>
+                    <p>
+                        ひらめきを、カタチに。<br />自分だけの表現を見つけ、仲間とつくり、<br />未来へ踏み出すクリエイタースクール。
+                    </p>
+                    <i class="circle-arrow">→</i>
+                </button>
+            </section>
+            <section
+                class="product"
+                id="product"
+                aria-labelledby="product-title"
+            >
+                <div class="section-banner">
+                    <p>プロダクト</p>
+                    <h2 id="product-title">PRODUCT</h2>
+                    <span class="banner-detail">CREATOR SCHOOL / PRODUCT</span
+                    ><strong
+                        >学びを、作品に。あなたのクリエイティブをカタチにする。</strong
+                    >
+                </div>
+                <div class="product-grid">
+                    <button class="product-visual" data-open="gallery">
+                        <img
+                            src="assets/product.webp"
+                            alt="屋上から青とピンクに輝く未来の都市を見渡すキャラクター"
+                            width="1672"
+                            height="941"
+                            loading="lazy"
+                        /><span class="product-quote"
+                            >描く、つくる。<br />未来を変える。</span
+                        ><span class="play-label"
+                            ><i>▶</i>作品の世界を見る <b>↗</b></span
+                        >
+                    </button>
+                    <div class="product-info">
+                        <button class="release-card" data-open="product">
+                            <span class="new-badge" aria-hidden="true">NEW</span
+                            ><strong>Luminous Saga</strong
+                            ><span class="release-jp">ルミナス・サガ</span
+                            ><time datetime="2025-09-22"
+                                >2025年9月22日（月）</time
+                            ><span class="platforms"
+                                ><span>PC</span><span>Web</span
+                                ><span>Concept</span></span
+                            >
+                        </button>
+                        <div class="feature-grid">
+                            <button
+                                class="feature-card campaign"
+                                data-open="campaign"
+                            >
+                                <strong
+                                    ><svg><use href="#icon-trophy" /></svg
+                                    >作品制作チャレンジ</strong
+                                >
+                                <p>
+                                    あなたの「好き」をテーマに、<br />オリジナル作品をつくろう。<br />最初の一歩を、ここから。
+                                </p>
+                                <span>チャレンジの詳細を見る <b>›</b></span>
+                            </button>
+                            <div class="feature-card esports">
+                                <strong
+                                    ><svg><use href="#icon-game" /></svg
+                                    >CREATIVE SESSION</strong
+                                >
+                                <p>
+                                    仲間のアイデアに出会い、<br />つくる楽しさを広げよう。
+                                </p>
+                                <button
+                                    class="session-button"
+                                    data-open="reservation"
+                                >
+                                    説明会に参加する <span>›</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="contact" id="contact">
+                <div>
+                    <span class="mini-label">YOUR NEXT STEP</span>
+                    <h2>その「好き」から、はじめよう。</h2>
+                    <p>
+                        コースのこと、学びのこと。まずは気軽に聞いてみませんか。
+                    </p>
+                </div>
+                <button class="button gradient" data-open="reservation">
+                    オンライン説明会を予約 <span>↗</span>
+                </button>
+            </section>
+            <footer>
+                <span>© GRID DESIGN / GA COMPANY</span
+                ><span>デザイン練習用の架空サイト</span
+                ><a href="#top">BACK TO TOP ↑</a>
+            </footer>
+        </main>
+        <dialog id="detail-dialog" aria-labelledby="dialog-title">
+            <button class="dialog-close" aria-label="閉じる">×</button>
+            <div id="dialog-body"></div>
+        </dialog>
+        <svg
+            class="svg-definitions"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+        >
+            <symbol id="icon-calendar" viewBox="0 0 24 24">
+                <rect x="4" y="5" width="16" height="16" rx="2" />
+                <path d="M8 3v4m8-4v4M4 11h16m-12 4h2m4 0h2m-8 3h2" />
+            </symbol>
+            <symbol id="icon-spark" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="m9 15 6-6m-6 0h6v6" />
+            </symbol>
+            <symbol id="icon-mail" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 6 9 7 9-7" />
+            </symbol>
+            <symbol id="icon-instagram" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r=".6" />
+            </symbol>
+            <symbol id="icon-x" viewBox="0 0 24 24">
+                <path d="m4 3 16 18h-5L4 3h5l11 18M20 3 4 21" />
+            </symbol>
+            <symbol id="icon-youtube" viewBox="0 0 24 24">
+                <rect x="2" y="5" width="20" height="14" rx="4" />
+                <path d="m10 9 5 3-5 3Z" />
+            </symbol>
+            <symbol id="icon-trophy" viewBox="0 0 24 24">
+                <path
+                    d="M7 3h10v7a5 5 0 0 1-10 0ZM7 5H3v3c0 3 2 4 5 4m9-7h4v3c0 3-2 4-5 4m-4 3v5m-5 1h10"
+                />
+            </symbol>
+            <symbol id="icon-game" viewBox="0 0 24 24">
+                <path
+                    d="M7 6h10c3 0 4 3 5 9s-3 6-5 2H7c-2 4-6 4-5-2S4 6 7 6Z M7 9v6m-3-3h6m6-2h.1m3 4h.1"
+                />
+            </symbol>
+        </svg>
+    </body>
+</html>
